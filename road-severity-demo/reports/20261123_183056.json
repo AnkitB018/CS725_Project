@@ -1,0 +1,42 @@
+{
+  "time": "2026-11-23T18:30:56",
+  "lat": 22.590425,
+  "lon": 88.41692,
+  "place": "Bidhannagar, Greater Kolkata, Rajarhat, North 24 Parganas, West Bengal, India",
+  "inputs": {
+    "speed_kmh": 100,
+    "hour": 21,
+    "day_of_week": 2,
+    "month": 11,
+    "road_class": 3,
+    "road_type": 6,
+    "junction": false,
+    "urban": 2,
+    "light": 6,
+    "weather": 2,
+    "surface": 2,
+    "n_car": 1,
+    "n_two": 0,
+    "n_truck": 0,
+    "n_bus": 0,
+    "n_van": 0,
+    "n_cycle": 0,
+    "n_escooter": 0,
+    "n_other": 0,
+    "ped": true,
+    "moto": false,
+    "cyc": false,
+    "child": false,
+    "n_cas": 1,
+    "driver_age": 0,
+    "casualty_age": 0
+  },
+  "level": "HIGH",
+  "probabilities": {
+    "Fatal": 0.3203076461616854,
+    "Serious": 0.3614556614859316,
+    "Slight": 0.31823669235238294
+  },
+  "model": "Gradient Boosting",
+  "photo": null
+}

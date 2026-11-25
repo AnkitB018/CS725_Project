@@ -1,0 +1,65 @@
+column,role,reason / note
+number_of_vehicles,feature,number
+number_of_casualties,feature,number (partly an outcome of the crash; test with and without it)
+speed_limit,feature,number
+hour,feature (built),made from time / date
+month,feature (built),made from time / date
+day_of_week,feature,number
+first_road_class,feature,category code
+road_type,feature,category code
+junction_detail,feature,category code
+junction_control,feature,category code
+second_road_class,feature,category code
+pedestrian_crossing,feature,category code
+light_conditions,feature,category code
+weather_conditions,feature,category code
+road_surface_conditions,feature,category code
+carriageway_hazards,feature,category code
+urban_or_rural_area,feature,category code
+trunk_road_flag,feature,category code
+police_force,optional feature,location / police force
+latitude,optional feature,location / police force
+longitude,optional feature,location / police force
+collision_index,id / reference,not used as a clue
+collision_year,id / reference,not used as a clue
+date,used to build other columns,kept as a proper date; month is taken from it
+time,used to build other columns,turned into the number 'hour'
+collision_severity,used to build other columns,turned into the target columns severity_code and severity
+collision_ref_no,dropped,"another ID, no information"
+location_easting_osgr,dropped,same information as latitude / longitude
+location_northing_osgr,dropped,same information as latitude / longitude
+local_authority_district,dropped,obsolete: -1 in almost every row
+local_authority_ons_district,dropped,hundreds of text codes; a model could memorise places
+local_authority_highway,dropped,hundreds of text codes; a model could memorise places
+local_authority_highway_current,dropped,hundreds of text codes; a model could memorise places
+lsoa_of_accident_location,dropped,"35,000 text codes; a model could memorise places"
+first_road_number,dropped,road numbers: thousands of different values
+second_road_number,dropped,road numbers: thousands of different values
+junction_detail_historic,dropped,old coding: unstable across years (Step 4); use junction_detail
+pedestrian_crossing_human_control_historic,dropped,old coding: unstable across years (Step 4); use pedestrian_crossing
+pedestrian_crossing_physical_facilities_historic,dropped,old coding: unstable across years (Step 4); use pedestrian_crossing
+carriageway_hazards_historic,dropped,old coding: unstable across years (Step 4); use carriageway_hazards
+special_conditions_at_site,dropped,unstable across years (Step 4): missing in 0.3% of 2021 rows but 86% of 2025 rows
+did_police_officer_attend_scene_of_accident,dropped,"only known AFTER police arrive, and police attend serious crashes more: leaks the outcome"
+enhanced_severity_collision,dropped,built from the injury severity: leaks the answer
+collision_injury_based,dropped,built from the injury severity: leaks the answer
+collision_adjusted_severity_serious,dropped,built from the injury severity: leaks the answer
+collision_adjusted_severity_slight,dropped,built from the injury severity: leaks the answer
+n_pedal_cycle,feature (vehicle clue),summarised per crash from the vehicle files
+n_motorcycle,feature (vehicle clue),summarised per crash from the vehicle files
+n_car_taxi,feature (vehicle clue),summarised per crash from the vehicle files
+n_van,feature (vehicle clue),summarised per crash from the vehicle files
+n_goods_vehicle,feature (vehicle clue),summarised per crash from the vehicle files
+n_bus,feature (vehicle clue),summarised per crash from the vehicle files
+n_escooter,feature (vehicle clue),summarised per crash from the vehicle files
+n_other_vehicle,feature (vehicle clue),summarised per crash from the vehicle files
+youngest_driver_age,feature (vehicle clue),summarised per crash from the vehicle files
+oldest_driver_age,feature (vehicle clue),summarised per crash from the vehicle files
+n_pedestrian_casualties,feature (casualty clue),"summarised per crash from the casualty files; says who was hurt, not how badly"
+n_cyclist_casualties,feature (casualty clue),"summarised per crash from the casualty files; says who was hurt, not how badly"
+n_motorcyclist_casualties,feature (casualty clue),"summarised per crash from the casualty files; says who was hurt, not how badly"
+n_escooter_casualties,feature (casualty clue),"summarised per crash from the casualty files; says who was hurt, not how badly"
+n_child_casualties,feature (casualty clue),"summarised per crash from the casualty files; says who was hurt, not how badly"
+youngest_casualty_age,feature (casualty clue),"summarised per crash from the casualty files; says who was hurt, not how badly"
+oldest_casualty_age,feature (casualty clue),"summarised per crash from the casualty files; says who was hurt, not how badly"
+casualty_severity and other *_severity columns in the casualty file,dropped,the crash severity is the most severe casualty severity: leaks the answer

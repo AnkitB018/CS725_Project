@@ -1,0 +1,10 @@
+,Accuracy,Macro-F1 (default),Macro-F1 (tuned),Fatal recall,Fatal precision,AP Fatal,AP Serious,Fatal caught in top 10%
+Always Slight,0.738,0.283,0.283,0.0,0.0,0.014,0.248,0.1
+Logistic Regression | collision clues only,0.652,0.288,0.399,0.082,0.11,0.052,0.319,0.347
+Logistic Regression | plus vehicle and casualty clues,0.7,0.327,0.445,0.111,0.168,0.091,0.389,0.492
+Gradient Boosting | collision clues only,0.631,0.292,0.408,0.098,0.096,0.059,0.344,0.409
+Gradient Boosting | plus vehicle and casualty clues,0.7,0.368,0.468,0.153,0.183,0.124,0.42,0.559
+Random Forest | collision clues only,0.632,0.284,0.41,0.122,0.094,0.06,0.343,0.401
+Random Forest | plus vehicle and casualty clues,0.704,0.321,0.467,0.139,0.199,0.128,0.419,0.544
+MLP | collision clues only,0.655,0.293,0.403,0.163,0.074,0.05,0.332,0.364
+MLP | plus vehicle and casualty clues,0.688,0.36,0.46,0.173,0.149,0.116,0.411,0.534

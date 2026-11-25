@@ -1,0 +1,42 @@
+{
+  "time": "2026-11-23T18:13:34",
+  "lat": 19.076,
+  "lon": 72.8777,
+  "inputs": {
+    "speed_kmh": 50,
+    "hour": 18,
+    "day_of_week": 2,
+    "month": 11,
+    "road_class": 6,
+    "road_type": 6,
+    "junction": false,
+    "urban": 1,
+    "light": 1,
+    "weather": 1,
+    "surface": 1,
+    "n_car": 1,
+    "n_two": 0,
+    "n_truck": 0,
+    "n_bus": 0,
+    "n_van": 0,
+    "n_cycle": 0,
+    "n_escooter": 0,
+    "n_other": 0,
+    "ped": false,
+    "moto": false,
+    "cyc": false,
+    "child": false,
+    "n_cas": 1,
+    "driver_age": 45,
+    "casualty_age": 0
+  },
+  "level": "LOW",
+  "probabilities": {
+    "Fatal": 0.011398578332864345,
+    "Serious": 0.2732168141964195,
+    "Slight": 0.7153846074707161
+  },
+  "model": "Gradient Boosting",
+  "mode": "dispatch",
+  "photo": null
+}

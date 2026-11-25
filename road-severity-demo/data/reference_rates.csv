@@ -1,0 +1,9 @@
+group,crashes,fatal_pct,serious_pct
+all crashes,513798,1.47,22.74
+pedestrian hurt,90722,2.13,29.64
+pedestrian hurt + fast road (50+ mph),2994,17.13,38.44
+motorcyclist hurt,78854,2.17,32.53
+truck in the crash,20014,4.89,21.81
+cyclist hurt,76876,0.59,24.87
+fast road (50+ mph),113627,3.53,27.28
+slow road (30 mph or less),355421,0.77,21.14
